@@ -1,0 +1,16 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "moduleResolution": "bundler",
+    "emitDecoratorMetadata": false,
+    "target": "es2022",
+    "module": "preserve",
+    "lib": ["es2020", "dom"],
+    "baseUrl": ".",
+    "paths": {
+      "@task-management-system/auth": ["features/src/index.ts"],
+      "@task-management-system/data-access": ["core/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
